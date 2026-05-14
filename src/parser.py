@@ -43,6 +43,7 @@ class Parser:
                 exit(1)
             
             statements.append(stmt)
+        return Loop(statements)
 
     def parse_stmt(self):
         beginning = self.advance()
