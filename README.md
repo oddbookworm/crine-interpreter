@@ -1,0 +1,2 @@
+# crine-interpreter
+Interprets 😭🙏🥀 programs
