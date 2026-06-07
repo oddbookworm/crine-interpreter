@@ -7,7 +7,7 @@ if len(argv) < 2:
     print("bro wheres the file 😭🙏")
     exit(1)
 
-with open(argv[1], "r") as file:
+with open(argv[1], "r", encoding='utf-8') as file:
     content = file.read()
 
 tokens = tokeniser.Tokeniser().tokenise(content)
